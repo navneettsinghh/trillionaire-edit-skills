@@ -1,6 +1,7 @@
 # Trillionaire Edit Skills
 
-Editing skills for Claude, held to an unreasonably high standard. Members only.
+Editing skills for Claude, held to an unreasonably high standard. Free for everyone to use.
+
 
 | Skill | What it edits |
 |---|---|
